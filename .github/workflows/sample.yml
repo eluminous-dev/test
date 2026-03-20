@@ -10,3 +10,8 @@ jobs:
         run: echo "Hello step1"
       - name: version check
         run: node -v
+  run-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: run lint
+        run: eslint "{src,apps,libs,test}/**/*.ts"
