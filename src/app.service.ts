@@ -7,6 +7,6 @@ export class AppService {
   }
 
   e2(): string {
-    return 'Hello e2!';
+    return 'Hello e2 !!';
   }
 }
