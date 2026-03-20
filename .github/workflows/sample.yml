@@ -14,4 +14,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: run lint
-        run: eslint "{src,apps,libs,test}/**/*.ts"
+        run: npm run lint-check
