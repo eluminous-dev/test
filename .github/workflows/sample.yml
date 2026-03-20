@@ -1,0 +1,12 @@
+name: Sample CI
+
+on: [push]
+
+jobs:
+  run-shell-command:
+    runs-on: ubuntu-20.04
+    steps:
+      - name: echo a string
+        run: echo "Hello step1"
+      - name: version check
+        run: node -v
